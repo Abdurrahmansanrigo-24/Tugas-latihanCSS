@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(to right, #f7b41d, #fbb420);
+  padding: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.left-header {
+  display: flex;
+  align-items: center;
+  }
+
+.logo {
+  width: 200px;
+  height: auto;
+}
+
+.right-header {
+  text-align: right;
+  max-width: 50%;
+  border-right: 2px solid #3b3737;
+  padding: 15px;
+}
+
+.keunggulan {
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0;
+  color: #333;
+}
+
+.nama-sekolah {
+  background-color: #00264d;
+  color: orange;
+  padding: 5px 10px;
+  display: inline-block;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+.kontak span {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 14px;
+  color: #000;
+  
+}
+
+.navbar {
+  background-color: #001c3d;
+  padding: 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0;
+}
+
+.navbar a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-btn {
+  background-color: red;
+  color: white;
+}
+
+a:hover {
+    color: white;
+    background-color: red;
+}
